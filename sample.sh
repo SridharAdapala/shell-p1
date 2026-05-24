@@ -10,3 +10,4 @@ echo "Files in the current directory:"
 ls -l
 
 echo "Script execution completed."
+echo "setup is completed"
